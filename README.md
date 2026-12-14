@@ -1,1 +1,1 @@
-# genetic
+https://3mp1re.github.io/genetic/
