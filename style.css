@@ -1,0 +1,85 @@
+body {
+    margin: 20px;
+    color: #222;
+    background: white;
+    font: 16px/1.45 Arial, sans-serif;
+}
+
+main {
+    max-width: 760px;
+}
+
+h1 {
+    margin: 0.3em 0;
+    font-size: 1.65rem;
+}
+
+h2 {
+    margin: 0 0 8px;
+    font-size: 1.25rem;
+}
+
+p {
+    margin: 6px 0;
+}
+
+.course, .parameters, .reference {
+    color: #444;
+    font-size: 0.9rem;
+}
+
+form {
+    margin: 16px 0 8px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 8px;
+}
+
+input, button {
+    font: inherit;
+    padding: 3px 6px;
+}
+
+input {
+    width: 7em;
+}
+
+article {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid #bbb;
+}
+
+.result {
+    font-weight: bold;
+}
+
+details {
+    margin: 8px 0;
+}
+
+summary {
+    cursor: pointer;
+}
+
+.table-wrap {
+    margin: 6px 0 10px;
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 4px 8px;
+    text-align: left;
+}
+
+th {
+    background: #eee;
+}

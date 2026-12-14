@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Генетический алгоритм — ЛР 2</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="genetic.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="course">СИИ, лабораторная работа № 2, вариант 14</p>
+      <h1>Генетический алгоритм</h1>
+      <p><i>f</i>(<i>x</i>) = 48 − 38<i>x</i> − 71<i>x</i><sup>2</sup> + 5<i>x</i><sup>3</sup></p>
+      <p>Поиск минимума и максимума среди целых <i>x</i> от −10 до 53.</p>
+    </header>
+    <form id="controls">
+      <label>Начальное число генератора
+        <input id="seed" name="seed" type="number" min="0" max="4294967295" step="1" value="1" required>
+      </label>
+      <button type="submit">Запустить алгоритм</button>
+    </form>
+    <p class="parameters">4 особи, 2 скрещивания и 1 мутация за поколение, 50 итераций.</p>
+    <div id="results" class="results" aria-live="polite"></div>
+  </main>
+</body>
+</html>
